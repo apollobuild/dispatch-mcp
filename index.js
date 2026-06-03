@@ -3,7 +3,7 @@ import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
 import { z } from 'zod';
 
-const BASE = process.env.DISPATCH_API_URL || 'https://kboos-server.railway.app';
+const BASE = process.env.DISPATCH_API_URL || '';
 let token = process.env.DISPATCH_TOKEN || '';
 
 async function api(path, options = {}) {
